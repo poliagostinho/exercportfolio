@@ -1,0 +1,22 @@
+.cabecalho{
+    display: flex;
+    width: 100%;
+    align-items: center;
+    background-color: #ece9e5;
+
+}
+.navegacao{
+    height: 112px;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    column-gap: 3rem;
+    background-color: #ece9e5;
+    color: black;
+}
+.imagem{
+    height: 80px;
+    width: 80px;
+    margin-left: 20px;
+}
